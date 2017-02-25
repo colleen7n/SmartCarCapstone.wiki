@@ -4,5 +4,5 @@ To install pySerial, type the following into the terminal:
 
 `pip install pySerial`
 
-The current program runs on Python2, but in the future we might be using python3, in which case pip3 would be used.
+The current program is written in Python 2.x, but once we enhance it to work for Python3.x, pip3 will be used in the previous command
 
