@@ -1,4 +1,4 @@
-The SmartCar project uses a special library called [pySerial](https://pythonhosted.org/pyserial/index.html) to handle the serial communication between the Raspberry Pi computer and the ELM327 device connected to the OBD-II port.
+The SmartCar project uses a special library called [pySerial](https://pythonhosted.org/pyserial/index.html) to handle the usb to OBDII port device's serial port communication.
 
 To install pySerial, type the following into the terminal:
 
