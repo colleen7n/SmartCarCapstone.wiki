@@ -1,4 +1,4 @@
-Can script:
+CAN script:
 
 1. error check ttyusb connections
 2. send all PIDs at the same time
