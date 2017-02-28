@@ -7,4 +7,6 @@ CAN script:
 5. try to control interior stuff like windshield wipers and lights. 
 6. tire pressure sensor
 7. water sensor
+8. break in detection
+9. accident detection
 
