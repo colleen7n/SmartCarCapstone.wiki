@@ -5,7 +5,8 @@
 4. Check if there is a fix on satellite otherwise raise a flag.
 5. Parse fix and coordinates from raw string.
 
-**Output: Latitude,longitude**
+**Output: Latitude,longitude**     
+
 **## B. OBD.py**
 
 
