@@ -6,5 +6,9 @@ To install pySerial, type the following into the terminal:
 
 `pip3 install pyrebase`
 
+**install kivy
+
+
+
 The current program is written in Python 2.x, but once we enhance it to work for Python3.x, pip3 will be used in the previous command
 
