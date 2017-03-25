@@ -1,0 +1,1 @@
+The high-level software algorithm for the raspberry pi 3 database consists of establishing a connection to the database, gathering data from the database, and manipulating that data within the raspberry pi to produce a desired output.
