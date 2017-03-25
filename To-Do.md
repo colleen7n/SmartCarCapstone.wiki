@@ -12,8 +12,18 @@ https://stackoverflow.com/questions/29557353/how-can-i-improve-pyserial-read-spe
 
 3. retrieve basic data in 2 batches of 6 for the GUI
 
+       RPM                    MPH                        Fuel Level
+Engine Fuel Rate             Range                   Engine Coolant Temp
+
+    Engine Load        Mass Airflow Rate        Relative Throttle Position
+  Percent Torque        Intake Air Temp               Engine Oil Temp
+  
+
 Advanced CAN data:
-1. try to control interior stuff like windshield wipers and lights. 
+1. Windshield Wipers
+2. Lights
+3. Radio
+4. Windows
 
 Other sensors:
 1. tire pressure sensor
