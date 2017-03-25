@@ -1,8 +1,8 @@
-January-
-Week 1 (8-14): Come up with BOM, start ordering materials, come up with algorithm and design
-Week 2 (15-21): Research on OBD2 port connection
-Week 3 (22-28): Started using the ELM327 and connected to OBD2 port
-Week 4 (29-4): Started programming in python for reading data from ELM 327
+January-  
+Week 1 (8-14): Come up with BOM, start ordering materials, come up with algorithm and design  
+Week 2 (15-21): Research on OBD2 port connection  
+Week 3 (22-28): Started using the ELM327 and connected to OBD2 port  
+Week 4 (29-4): Started programming in python for reading data from ELM 327  
 
 February-
 Week 5 (5-11): Tried using the bluetooth connection- no success. Moved forward without bluetooth
