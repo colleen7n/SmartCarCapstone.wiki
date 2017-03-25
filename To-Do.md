@@ -13,5 +13,6 @@ CAN script:
 *to call the function "hello" from file1.py located in same directory:
 
 import file1
+
 file1.hello()
 
