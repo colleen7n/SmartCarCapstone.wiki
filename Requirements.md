@@ -1,4 +1,4 @@
-High Level Priority:
+High Priority:
 1. Basic CAN data
 2. Camera
 3. GPS display
