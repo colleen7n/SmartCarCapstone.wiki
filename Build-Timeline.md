@@ -21,7 +21,7 @@ Week 13 (2-8): Start doing advanced CAN- identify CAN IDs for car
 Week 14 (9-15): Experiment with CAN IDs. Test and debug  
 Week 15 (16-22): Continue with CAN IDs and GUI integration  
 Week 16 (23-29): Debugging and testing  
-Week 17 (30-6): Debugging and testing  
+Week 17 (30-6): Finish debugging and testing for CAN IDs and GUI integration  
 
 May-  
 Week 18 (7-13): Integrate database with the rest of the code  
