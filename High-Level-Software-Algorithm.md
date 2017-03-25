@@ -15,5 +15,6 @@
 5. Send command for up to 6 data points
 6. read raw strings
 7. confirm data makes sense otherwise raise error
-8. Parse data and store.
+8. Parse data and store.    
 
+**### Database.py**
