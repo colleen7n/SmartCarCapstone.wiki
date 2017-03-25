@@ -22,9 +22,8 @@ Other sensors:
 4. break in detection
 5. accident detection
 
-*to call the function "hello" from file1.py located in same directory:
+Link GUI to CAN data:
 
 import file1
-
 file1.hello()
 
