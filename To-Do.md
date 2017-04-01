@@ -12,11 +12,9 @@ https://stackoverflow.com/questions/29557353/how-can-i-improve-pyserial-read-spe
 
 3. retrieve basic data in 2 batches of 6 for the GUI
 
-       RPM                    MPH                        Fuel Level
-Engine Fuel Rate             Range                   Engine Coolant Temp
+RPM            MPH          Fuel Level          Engine Fuel Rate          Range       Engine Coolant Temp
 
-    Engine Load        Mass Airflow Rate        Relative Throttle Position
-  Percent Torque        Intake Air Temp               Engine Oil Temp
+Engine Load        Mass Airflow Rate        Relative Throttle Position      Percent Torque        Intake Air Temp               Engine Oil Temp
   
 
 Advanced CAN data:
