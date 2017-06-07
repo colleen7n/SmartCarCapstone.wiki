@@ -8,7 +8,7 @@
 **Output: Latitude,longitude**     
 
 # OBD.py
-
+**obd_data()**
 1. Set serial connection and confirm
 2. Initialize  or reset OBD adapter
 3. turn command echo off
@@ -16,7 +16,17 @@
 5. Send command for up to 6 data points
 6. read raw strings
 7. confirm data makes sense otherwise raise error
-8. Parse data and store.    
+8. Parse data and store.
+
+**error_codes()** 
+1. Set serial connection and confirm
+2. Initialize  or reset OBD adapter
+3. turn command echo off
+4. clear buffers  
+5. Requests up to 3 error codes
+
+**interpret_error_code(error_code)**
+1. decodes raw error code data to the correct alphanumeric display
 
 # Database.py
 
