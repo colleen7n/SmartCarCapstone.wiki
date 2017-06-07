@@ -1,4 +1,4 @@
-# A. GPS.py
+# GPS.py
 1. Set the serial connection and confirm.
 2. Flush buffer input
 3. read buffer
@@ -7,7 +7,7 @@
 
 **Output: Latitude,longitude**     
 
-# B. OBD.py
+# OBD.py
 1. Set serial connection and confirm
 2. Initialize  or reset OBD adapter
 3. turn command echo off
