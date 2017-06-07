@@ -8,6 +8,7 @@
 **Output: Latitude,longitude**     
 
 # OBD.py
+
 1. Set serial connection and confirm
 2. Initialize  or reset OBD adapter
 3. turn command echo off
