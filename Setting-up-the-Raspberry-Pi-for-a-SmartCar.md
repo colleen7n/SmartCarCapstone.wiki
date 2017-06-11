@@ -1,12 +1,16 @@
 The SmartCar project uses a special library called [pySerial](https://pythonhosted.org/pyserial/index.html) to handle the usb to OBDII port device's serial port communication.
 
-To install pySerial, type the following into the terminal:
+Pyserial
 
 `pip install pySerial`
 
+Pyrebase
+
 `pip3 install pyrebase`
 
-**install kivy
+kivy
+
+https://kivy.org/docs/installation/installation-rpi.html
 
 
 
