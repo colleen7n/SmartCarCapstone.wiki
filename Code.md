@@ -9,3 +9,5 @@ SmartCarCapstone.kv - kivy file
 smart_carGUI.py - kivy launch file
 
 gps.py - contains code for navigation
+
+writing.py - rough code for gathering engine data for writing purposes
