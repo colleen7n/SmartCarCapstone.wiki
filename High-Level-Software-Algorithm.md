@@ -1,3 +1,4 @@
+
 # GPS.py
 1. Set the serial connection and confirm.
 2. Flush buffer input
