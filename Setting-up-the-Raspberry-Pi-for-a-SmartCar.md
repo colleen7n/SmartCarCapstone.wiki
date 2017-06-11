@@ -1,5 +1,7 @@
 The SmartCar project uses a special library called [pySerial](https://pythonhosted.org/pyserial/index.html) to handle the usb to OBDII port device's serial port communication.
 
+Pyrebase is used for the database
+
 Pyserial
 
 `pip install pySerial`
@@ -11,6 +13,10 @@ Pyrebase
 kivy
 
 https://kivy.org/docs/installation/installation-rpi.html
+
+camera
+
+https://thepihut.com/blogs/raspberry-pi-tutorials/16021420-how-to-install-use-the-raspberry-pi-camera
 
 
 
